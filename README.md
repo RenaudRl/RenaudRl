@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/btc-studio-logo.png" alt="BornToCraft Studio logo: a silver and copper B-machine wrapped in ivy" width="180" />
-
 # BornToCraft Studio
 
 **Minecraft plugins and builds** · Typewriter extensions · Paper and Velocity forks
