@@ -19,7 +19,7 @@
 
 | | |
 |---|---|
-| **Free extensions** | 22 open-source extensions for the [Typewriter plugin](https://github.com/gabber235/Typewriter) (by [@gabber235](https://github.com/gabber235)), all GPLv3 and documented on [docs.borntocraftstudio.net](https://docs.borntocraftstudio.net). Browse them by the [`typewriter-extension`](https://github.com/search?q=user%3ARenaudRl+topic%3Atypewriter-extension&type=repositories) topic. |
+| **Free extensions** | 22 open-source extensions (17 maintained) for the [Typewriter plugin](https://github.com/gabber235/Typewriter) (by [@gabber235](https://github.com/gabber235)), all GPLv3 and documented on [docs.borntocraftstudio.net](https://docs.borntocraftstudio.net). Browse them by the [`typewriter-extension`](https://github.com/search?q=user%3ARenaudRl+topic%3Atypewriter-extension&type=repositories) topic. |
 | **Premium extensions** | On [BuiltByBit](https://builtbybit.com/creators/borntocraftstudio.782183/) and [Voxel Shop](https://voxel.shop/user/57304/borntocraftstudio). |
 | **Server fork** | [BTC Core](https://github.com/RenaudRl/BTC-CORE-Fork): Paper fork built on AdvancedSlimePaper. |
 | **Proxy fork** | [BTC Velocity](https://github.com/RenaudRl/BTCVelocity): Velocity fork for the BTC network. |
@@ -64,17 +64,17 @@ Java 25 · Kotlin · Paper · Folia · Velocity · AdvancedSlimePaper
 | [Companion](https://github.com/RenaudRl/TypeWriter-Companion-Public) | NPC companion system |
 | [OmniGUI](https://github.com/RenaudRl/Typewriter-OmniGUIExtension) | Menu framework: views, pagination, dynamic layouts |
 | [InputTrigger](https://github.com/RenaudRl/TypeWriter-InputTrigger) | Turn player input into Typewriter triggers |
+| [DialogMenu](https://github.com/RenaudRl/Typewriter-DialogMenuExtension) | Custom dialog menus |
 
 </details>
 
 <details>
-<summary><b>Systems and community</b></summary>
+<summary><b>Community</b></summary>
 
 | Extension | What it does |
 |---|---|
-| [RegionProtection](https://github.com/RenaudRl/Typewriter-RegionProtectionExtension) | Zone and region protection |
 | [VoteSystem](https://github.com/RenaudRl/TypeWriter-VoteSystem-Public) | Player voting and rewards |
-| [Community](https://github.com/RenaudRl/CommunityExtension) | Community and social features |
+| [Community](https://github.com/RenaudRl/CommunityExtension) | Discord integration |
 
 </details>
 
@@ -93,7 +93,7 @@ Java 25 · Kotlin · Paper · Folia · Velocity · AdvancedSlimePaper
 
 | Extension | What it does |
 |---|---|
-| [DialogMenu](https://github.com/RenaudRl/Typewriter-DialogMenuExtension) | Custom dialog menus |
+| [RegionProtection](https://github.com/RenaudRl/Typewriter-RegionProtectionExtension) | Zone and region protection, replaced by the official Region extension |
 | [ArcheryMinigame](https://github.com/RenaudRl/TypeWriter-ArcheryMinigameExtension-Public) | Archery minigame |
 | [AdvancedEnchantments](https://github.com/RenaudRl/TypeWriter-AdvancedEnchantmentsExtension) | AdvancedEnchantments bridge |
 | [DualDisplay](https://github.com/RenaudRl/TypeWriter-DualDisplayExtension) | Multi-point text display |
@@ -110,7 +110,7 @@ Java 25 · Kotlin · Paper · Folia · Velocity · AdvancedSlimePaper
 <td width="50%" valign="top">
 
 ### [BTC Core](https://github.com/RenaudRl/BTC-CORE-Fork)
-<sub>Paper 26.2 fork, built on AdvancedSlimePaper</sub>
+<sub>Paper 26.3 fork, built on AdvancedSlimePaper</sub>
 
 - 220 → 33.8 ms MSPT, measured with 50 players on 50 SlimeWorld islands
 - Redstone compiler about 4.8× faster than Alternate Current, with no neighbour updates
@@ -124,7 +124,7 @@ Java 25 · Kotlin · Paper · Folia · Velocity · AdvancedSlimePaper
 ### [BTC Velocity](https://github.com/RenaudRl/BTCVelocity)
 <sub>Velocity fork for the BTC network</sub>
 
-- Minecraft 26.2 (protocol 776)
+- Minecraft 26.3 (protocol 777)
 - Native permission resolver, no LuckPerms dependency
 - Versioned `btc:bridge` protocol between proxy and backends
 - Pixel-accurate MOTD alignment, Redis/Valkey/Dragonfly, PostgreSQL
